@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title description">
+  <title id="title">HTTP Method Analyzer logo</title>
+  <desc id="description">A cyan and purple shield marked HTTP with a magnifying glass on a dark background.</desc>
+  <defs>
+    <linearGradient id="glow" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#22d3ee"/>
+      <stop offset="100%" stop-color="#a855f7"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="512" height="512" rx="90" fill="#0b1020"/>
+
+  <path d="M256 65 L390 115 V230
+           C390 322 335 382 256 423
+           C177 382 122 322 122 230 V115 Z"
+        fill="#141d35" stroke="url(#glow)" stroke-width="12"/>
+
+  <text x="256" y="245" text-anchor="middle"
+        font-family="monospace" font-size="69"
+        font-weight="bold" fill="#e2e8f0">HTTP</text>
+
+  <circle cx="302" cy="311" r="39"
+          fill="#141d35" stroke="#22d3ee" stroke-width="10"/>
+  <line x1="331" y1="340" x2="362" y2="371"
+        stroke="#a855f7" stroke-width="12"
+        stroke-linecap="round"/>
+
+  <text x="256" y="473" text-anchor="middle"
+        font-family="monospace" font-size="22"
+        letter-spacing="3" fill="#94a3b8">METHOD ANALYZER</text>
+</svg>

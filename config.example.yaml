@@ -1,0 +1,48 @@
+# HTTP Method Analyzer reusable configuration
+# Explicit command-line options override values in this file.
+config_version: 1
+
+targets:
+  - https://example.com/
+
+timeout: 10
+concurrency: 2
+rate_limit: 1.0
+retries: 0
+retry_backoff: 0.5
+repeat: 1
+
+follow_redirects: false
+allow_cross_host_redirects: false
+insecure: false
+
+# Values can also be written as a list of "Name: value" strings.
+headers:
+  Accept-Language: en
+
+verification_methods: []
+custom_methods:
+  - GET
+  - PROPFIND
+  - BREW
+verify_custom_methods: false
+allow_unknown_method_verification: false
+
+# Store token data in a protected file, never directly in YAML.
+# token_file: ./token.txt
+# compare_auth: true
+
+# cors_origin: https://client.example
+# cors_method: GET
+
+# openapi_file: ./openapi.yaml
+# openapi_paths:
+#   - /pets
+
+history_db: ./http-method-history.sqlite3
+json_report: ./report.json
+html_report: ./report.html
+
+fail_on: []
+findings_exit_code: 6
+log_level: WARNING
